@@ -286,11 +286,6 @@ Daily Paper Reader 的论文发现、重排与阅读增强链路受益于以下�
 
 可以。它很适合做实验室公共论文面板，或者作为团队内部的论文发现与阅读入口。
 
-## 💬 欢迎交流
-
-QQ 群：583867967（欢迎交流，已有：1641 人）
-
-
 ## ⭐ Star History
 
 <a href="https://www.star-history.com/?type=date&repos=ziwenhahaha%2Fdaily-paper-reader">
